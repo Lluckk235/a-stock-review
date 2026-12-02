@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "weekday": "Monday",
+  "date": "2026-12-02",
+  "weekday": "Wednesday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -9,227 +9,145 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3674.49,
-      "pct": 1.89
+      "price": 3662.45,
+      "pct": 0.25
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2542.18,
-      "pct": 4.02
+      "price": 2483.49,
+      "pct": 0.58
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1422.0,
-      "pct": 5.63
+      "price": 1389.5,
+      "pct": 1.3
     }
   ],
   "breadth": {
-    "up": 6047,
-    "down": 595,
-    "limit_up_sina": 441,
-    "limit_up": 226,
+    "up": 4294,
+    "down": 2240,
+    "limit_up_sina": 81,
+    "limit_up": 53,
     "limit_up_source": "东财涨停池",
-    "broken": 34,
-    "limit_down": 1
+    "broken": 28,
+    "limit_down": 2
   },
   "sectors_up": [
     {
-      "code": "BK1295",
-      "name": "其他数字媒体",
-      "pct": 13.31,
-      "inflow": 4.17
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "pct": 6.53,
+      "inflow": 11.31
     },
     {
-      "code": "BK1326",
-      "name": "半导体设备",
-      "pct": 10.42,
-      "inflow": 32.1
+      "code": "BK1589",
+      "name": "通信应用增值服务",
+      "pct": 5.31,
+      "inflow": 3.77
     },
     {
-      "code": "BK1408",
-      "name": "机器人",
-      "pct": 9.89,
-      "inflow": 10.12
+      "code": "BK1444",
+      "name": "IT服务Ⅲ",
+      "pct": 5.28,
+      "inflow": 17.26
     },
     {
-      "code": "BK1395",
-      "name": "机床工具",
-      "pct": 9.89,
-      "inflow": 2.34
+      "code": "BK1238",
+      "name": "IT服务Ⅱ",
+      "pct": 5.28,
+      "inflow": 17.26
     },
     {
-      "code": "BK1328",
-      "name": "集成电路封测",
-      "pct": 8.68,
-      "inflow": 7.1
+      "code": "BK1207",
+      "name": "计算机",
+      "pct": 4.56,
+      "inflow": 27.0
     }
   ],
-  "sectors_down": [
-    {
-      "code": "BK1587",
-      "name": "电信运营商",
-      "pct": -2.34,
-      "inflow": -3.78
-    },
-    {
-      "code": "BK1611",
-      "name": "国有大型银行Ⅲ",
-      "pct": -1.52,
-      "inflow": -4.44
-    },
-    {
-      "code": "BK1610",
-      "name": "股份制银行Ⅲ",
-      "pct": -1.42,
-      "inflow": -1.42
-    },
-    {
-      "code": "BK1363",
-      "name": "信托",
-      "pct": -1.22,
-      "inflow": -0.1
-    },
-    {
-      "code": "BK1494",
-      "name": "焦煤",
-      "pct": -0.94,
-      "inflow": 0.57
-    }
-  ],
-  "concepts_up": [
-    {
-      "code": "BK1152",
-      "name": "高带宽内存",
-      "pct": 10.25,
-      "inflow": 40.8
-    },
-    {
-      "code": "BK1145",
-      "name": "机器人执行器",
-      "pct": 9.23,
-      "inflow": 26.13
-    },
-    {
-      "code": "BK1630",
-      "name": "昨日首板",
-      "pct": 8.81,
-      "inflow": 199.58
-    },
-    {
-      "code": "BK0884",
-      "name": "光刻机",
-      "pct": 8.78,
-      "inflow": 28.84
-    },
-    {
-      "code": "BK1050",
-      "name": "昨日涨停_含一字",
-      "pct": 8.66,
-      "inflow": 201.44
-    }
-  ],
-  "inflow_top5": [
-    {
-      "name": "电子",
-      "inflow": 192.63
-    },
-    {
-      "name": "半导体",
-      "inflow": 127.47
-    },
-    {
-      "name": "机械设备",
-      "inflow": 89.71
-    },
-    {
-      "name": "数字芯片设计",
-      "inflow": 70.89
-    },
-    {
-      "name": "通用设备",
-      "inflow": 41.85
-    }
-  ],
+  "sectors_down": [],
+  "concepts_up": [],
+  "inflow_top5": [],
   "limit_up_list": [],
   "limit_down_list": [
     {
-      "code": "300044",
-      "name": "*ST赛为",
-      "pct": -10.256,
+      "code": "300663",
+      "name": "ST科蓝",
+      "pct": -19.95,
+      "reason": ""
+    },
+    {
+      "code": "688246",
+      "name": "嘉和美康",
+      "pct": -10.37,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
     "height": 5,
-    "seal_rate": 86.9,
-    "promote_rate": 34.3,
+    "seal_rate": 65.4,
+    "promote_rate": 9.1,
     "ladder": [
       {
         "day": 5,
         "count": 2,
         "names": [
-          "全筑股份",
-          "天圣制药"
+          "常山北明",
+          "拓维信息"
         ]
       },
       {
         "day": 4,
-        "count": 1,
+        "count": 2,
         "names": [
-          "证通电子"
+          "天创股份",
+          "光迅科技"
         ]
       },
       {
         "day": 3,
-        "count": 10,
+        "count": 1,
         "names": [
-          "常山北明",
-          "中嘉博创",
-          "拓维信息",
-          "三佳科技",
-          "安邦护卫",
-          "骏亚科技"
+          "黑芝麻"
         ]
       },
       {
         "day": 2,
-        "count": 133,
+        "count": 4,
         "names": [
-          "海宁皮城",
-          "荣联科技",
-          "宏川智慧",
-          "天源迪科",
-          "天创股份",
-          "华胜天成"
+          "北矿科技",
+          "中原环保",
+          "西昌电力",
+          "香飘飘"
         ]
       },
       {
         "day": 1,
-        "count": 80,
+        "count": 44,
         "names": [
-          "中南文化",
-          "青海春天",
-          "格尔软件",
-          "长华集团",
-          "兆丰股份",
-          "祥和实业"
+          "荣联科技",
+          "直真科技",
+          "西安饮食",
+          "新时达",
+          "神州数码",
+          "城地香江"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 226,
-    "broken": 34,
-    "promote_detail": "1进2: 今日2板133只 / 昨日首板388只"
+    "limit_up_sealed": 53,
+    "broken": 28,
+    "promote_detail": "1进2: 今日2板4只 / 昨日首板44只"
   },
   "status": {
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
     "sectors": "ok",
-    "concepts": "ok",
+    "concepts": "unreachable:HTTP Error 502: Bad Gateway",
+    "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
     "board_akshare": "ok",
     "limit_up": "ok",
     "limit_down": "ok"
