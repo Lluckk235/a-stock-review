@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "weekday": "Wednesday",
+  "date": "2026-12-03",
+  "weekday": "Thursday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -9,143 +9,231 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3662.45,
-      "pct": 0.25
+      "price": 3664.02,
+      "pct": -0.1
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2483.49,
-      "pct": 0.58
+      "price": 2464.51,
+      "pct": -0.8
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1389.5,
-      "pct": 1.3
+      "price": 1383.2,
+      "pct": -1.04
     }
   ],
   "breadth": {
     "up": 4294,
-    "down": 2240,
-    "limit_up_sina": 81,
-    "limit_up": 53,
+    "down": 2266,
+    "limit_up_sina": 118,
+    "limit_up": 88,
     "limit_up_source": "东财涨停池",
-    "broken": 28,
-    "limit_down": 2
+    "broken": 27,
+    "limit_down": 23
   },
-  "sectors_up": [
-    {
-      "code": "BK1448",
-      "name": "横向通用软件",
-      "pct": 6.53,
-      "inflow": 11.31
-    },
-    {
-      "code": "BK1589",
-      "name": "通信应用增值服务",
-      "pct": 5.31,
-      "inflow": 3.77
-    },
-    {
-      "code": "BK1444",
-      "name": "IT服务Ⅲ",
-      "pct": 5.28,
-      "inflow": 17.26
-    },
-    {
-      "code": "BK1238",
-      "name": "IT服务Ⅱ",
-      "pct": 5.28,
-      "inflow": 17.26
-    },
-    {
-      "code": "BK1207",
-      "name": "计算机",
-      "pct": 4.56,
-      "inflow": 27.0
-    }
-  ],
+  "sectors_up": [],
   "sectors_down": [],
   "concepts_up": [],
   "inflow_top5": [],
   "limit_up_list": [],
   "limit_down_list": [
     {
-      "code": "300663",
-      "name": "ST科蓝",
-      "pct": -19.95,
+      "code": "300703",
+      "name": "创源股份",
+      "pct": -11.325,
       "reason": ""
     },
     {
-      "code": "688246",
-      "name": "嘉和美康",
-      "pct": -10.37,
+      "code": "300413",
+      "name": "芒果超媒",
+      "pct": -11.213,
+      "reason": ""
+    },
+    {
+      "code": "920152",
+      "name": "昆工科技",
+      "pct": -11.088,
+      "reason": ""
+    },
+    {
+      "code": "688757",
+      "name": "胜科纳米",
+      "pct": -11.0,
+      "reason": ""
+    },
+    {
+      "code": "301030",
+      "name": "*ST仕净",
+      "pct": -10.526,
+      "reason": ""
+    },
+    {
+      "code": "300006",
+      "name": "莱美药业",
+      "pct": -10.509,
+      "reason": ""
+    },
+    {
+      "code": "600715",
+      "name": "文投控股",
+      "pct": -10.145,
+      "reason": ""
+    },
+    {
+      "code": "002651",
+      "name": "利君股份",
+      "pct": -10.033,
+      "reason": ""
+    },
+    {
+      "code": "002579",
+      "name": "中京电子",
+      "pct": -10.013,
+      "reason": ""
+    },
+    {
+      "code": "605018",
+      "name": "长华集团",
+      "pct": -10.008,
+      "reason": ""
+    },
+    {
+      "code": "600814",
+      "name": "杭州解百",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "603324",
+      "name": "盛剑科技",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "000678",
+      "name": "襄阳轴承",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "002122",
+      "name": "汇洲智能",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "002242",
+      "name": "九阳股份",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "002872",
+      "name": "天圣制药",
+      "pct": -10.0,
+      "reason": ""
+    },
+    {
+      "code": "002708",
+      "name": "光洋股份",
+      "pct": -9.99,
+      "reason": ""
+    },
+    {
+      "code": "603687",
+      "name": "大胜达",
+      "pct": -9.981,
+      "reason": ""
+    },
+    {
+      "code": "603960",
+      "name": "克来机电",
+      "pct": -9.978,
+      "reason": ""
+    },
+    {
+      "code": "002771",
+      "name": "真视通",
+      "pct": -9.974,
+      "reason": ""
+    },
+    {
+      "code": "603739",
+      "name": "蔚蓝生物",
+      "pct": -9.971,
+      "reason": ""
+    },
+    {
+      "code": "000889",
+      "name": "中嘉博创",
+      "pct": -9.96,
+      "reason": ""
+    },
+    {
+      "code": "000823",
+      "name": "超声电子",
+      "pct": -9.855,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
-    "height": 5,
-    "seal_rate": 65.4,
-    "promote_rate": 9.1,
+    "height": 6,
+    "seal_rate": 76.5,
+    "promote_rate": 16.4,
     "ladder": [
       {
-        "day": 5,
-        "count": 2,
+        "day": 6,
+        "count": 1,
         "names": [
-          "常山北明",
-          "拓维信息"
-        ]
-      },
-      {
-        "day": 4,
-        "count": 2,
-        "names": [
-          "天创股份",
-          "光迅科技"
+          "常山北明"
         ]
       },
       {
         "day": 3,
         "count": 1,
         "names": [
-          "黑芝麻"
+          "红太阳"
         ]
       },
       {
         "day": 2,
-        "count": 4,
+        "count": 12,
         "names": [
-          "北矿科技",
-          "中原环保",
-          "西昌电力",
-          "香飘飘"
+          "嘉环科技",
+          "华映科技",
+          "格尔软件",
+          "东华软件",
+          "先锋电子",
+          "荣联科技"
         ]
       },
       {
         "day": 1,
-        "count": 44,
+        "count": 74,
         "names": [
-          "荣联科技",
-          "直真科技",
-          "西安饮食",
-          "新时达",
-          "神州数码",
-          "城地香江"
+          "保利联合",
+          "江南化工",
+          "北化股份",
+          "昊华科技",
+          "易普力",
+          "中化国际"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 53,
-    "broken": 28,
-    "promote_detail": "1进2: 今日2板4只 / 昨日首板44只"
+    "limit_up_sealed": 88,
+    "broken": 27,
+    "promote_detail": "1进2: 今日2板12只 / 昨日首板73只"
   },
   "status": {
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
-    "sectors": "ok",
+    "sectors": "unreachable:HTTP Error 502: Bad Gateway",
     "concepts": "unreachable:HTTP Error 502: Bad Gateway",
     "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
     "board_akshare": "ok",
