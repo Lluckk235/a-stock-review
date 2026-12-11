@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "weekday": "Wednesday",
+  "date": "2026-12-11",
+  "weekday": "Friday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -9,215 +9,96 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3635.07,
-      "pct": -0.12
+      "price": 3652.71,
+      "pct": 0.49
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2304.29,
-      "pct": -1.35
+      "price": 2339.31,
+      "pct": 1.52
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1381.0,
-      "pct": 1.09
+      "price": 1387.14,
+      "pct": 0.44
     }
   ],
   "breadth": {
-    "up": 1255,
-    "down": 5382,
-    "limit_up_sina": 66,
-    "limit_up": 53,
+    "up": 5668,
+    "down": 947,
+    "limit_up_sina": 83,
+    "limit_up": 59,
     "limit_up_source": "东财涨停池",
-    "broken": 21,
-    "limit_down": 19
+    "broken": 30,
+    "limit_down": 9
   },
   "sectors_up": [
     {
+      "code": "BK1549",
+      "name": "旅游零售Ⅲ",
+      "pct": 7.98,
+      "inflow": 3.52
+    },
+    {
+      "code": "BK1269",
+      "name": "旅游零售Ⅱ",
+      "pct": 7.98,
+      "inflow": 3.52
+    },
+    {
       "code": "BK1563",
       "name": "自然景区",
-      "pct": 2.86,
-      "inflow": 1.65
+      "pct": 7.13,
+      "inflow": 3.09
     },
     {
-      "code": "BK1300",
-      "name": "院线",
-      "pct": 2.69,
-      "inflow": 1.39
+      "code": "BK1599",
+      "name": "其他医疗服务",
+      "pct": 7.07,
+      "inflow": 0.97
     },
     {
-      "code": "BK1502",
-      "name": "林业Ⅲ",
-      "pct": 2.1,
-      "inflow": 5.4
-    },
-    {
-      "code": "BK1255",
-      "name": "林业Ⅱ",
-      "pct": 2.1,
-      "inflow": 5.4
-    },
-    {
-      "code": "BK1560",
-      "name": "酒店",
-      "pct": 1.79,
-      "inflow": 0.06
+      "code": "BK1562",
+      "name": "人工景区",
+      "pct": 6.25,
+      "inflow": 1.61
     }
   ],
-  "sectors_down": [
-    {
-      "code": "BK1552",
-      "name": "超市",
-      "pct": -4.69,
-      "inflow": -1.25
-    },
-    {
-      "code": "BK1556",
-      "name": "教育运营及其他",
-      "pct": -4.49,
-      "inflow": -0.28
-    },
-    {
-      "code": "BK1551",
-      "name": "百货",
-      "pct": -4.39,
-      "inflow": -4.32
-    },
-    {
-      "code": "BK1585",
-      "name": "乳品",
-      "pct": -3.86,
-      "inflow": -2.1
-    },
-    {
-      "code": "BK1509",
-      "name": "水产饲料",
-      "pct": -3.78,
-      "inflow": -0.22
-    }
-  ],
-  "concepts_up": [
-    {
-      "code": "BK0816",
-      "name": "昨日连板",
-      "pct": 4.82,
-      "inflow": 0.42
-    },
-    {
-      "code": "BK1051",
-      "name": "昨日连板_含一字",
-      "pct": 4.58,
-      "inflow": -0.34
-    },
-    {
-      "code": "BK1131",
-      "name": "同步磁阻电机",
-      "pct": 2.68,
-      "inflow": 1.64
-    },
-    {
-      "code": "BK1645",
-      "name": "昨日打二板以上表现",
-      "pct": 2.41,
-      "inflow": 0.82
-    },
-    {
-      "code": "BK0885",
-      "name": "VPN",
-      "pct": 2.32,
-      "inflow": 11.64
-    }
-  ],
-  "inflow_top5": [
-    {
-      "name": "其他计算机设备",
-      "inflow": 19.08
-    },
-    {
-      "name": "计算机设备",
-      "inflow": 18.63
-    },
-    {
-      "name": "数字芯片设计",
-      "inflow": 9.14
-    },
-    {
-      "name": "光学元件",
-      "inflow": 6.25
-    },
-    {
-      "name": "林业Ⅲ",
-      "inflow": 5.4
-    }
-  ],
+  "sectors_down": [],
+  "concepts_up": [],
+  "inflow_top5": [],
   "limit_up_list": [],
   "limit_down_list": [
     {
-      "code": "920023",
-      "name": "*ST田野",
-      "pct": -15.714,
+      "code": "300123",
+      "name": "ST亚光",
+      "pct": -18.873,
       "reason": ""
     },
     {
       "code": "688066",
       "name": "*ST航图",
-      "pct": -13.333,
-      "reason": ""
-    },
-    {
-      "code": "300234",
-      "name": "开尔新材",
-      "pct": -12.35,
-      "reason": ""
-    },
-    {
-      "code": "300661",
-      "name": "圣邦股份",
-      "pct": -10.82,
-      "reason": ""
-    },
-    {
-      "code": "300044",
-      "name": "*ST赛为",
-      "pct": -10.738,
+      "pct": -15.789,
       "reason": ""
     },
     {
       "code": "600180",
       "name": "*ST瑞茂",
-      "pct": -10.465,
+      "pct": -10.39,
       "reason": ""
     },
     {
-      "code": "300977",
-      "name": "深圳瑞捷",
-      "pct": -10.329,
+      "code": "603359",
+      "name": "*ST东珠",
+      "pct": -10.294,
       "reason": ""
     },
     {
-      "code": "002144",
-      "name": "宏达高科",
-      "pct": -10.037,
-      "reason": ""
-    },
-    {
-      "code": "000536",
-      "name": "华映科技",
-      "pct": -10.022,
-      "reason": ""
-    },
-    {
-      "code": "600839",
-      "name": "四川长虹",
-      "pct": -10.021,
-      "reason": ""
-    },
-    {
-      "code": "002286",
-      "name": "保龄宝",
-      "pct": -10.02,
+      "code": "001255",
+      "name": "博菲电气",
+      "pct": -10.003,
       "reason": ""
     },
     {
@@ -227,116 +108,85 @@
       "reason": ""
     },
     {
-      "code": "000062",
-      "name": "深圳华强",
+      "code": "000838",
+      "name": "*ST发展",
       "pct": -10.0,
-      "reason": ""
-    },
-    {
-      "code": "603838",
-      "name": "四通股份",
-      "pct": -9.993,
-      "reason": ""
-    },
-    {
-      "code": "000593",
-      "name": "德龙汇能",
-      "pct": -9.977,
       "reason": ""
     },
     {
       "code": "603778",
       "name": "ST国晟",
-      "pct": -9.94,
+      "pct": -9.934,
       "reason": ""
     },
     {
-      "code": "600381",
-      "name": "青海春天",
-      "pct": -9.932,
-      "reason": ""
-    },
-    {
-      "code": "002771",
-      "name": "真视通",
-      "pct": -9.872,
-      "reason": ""
-    },
-    {
-      "code": "301311",
-      "name": "昆船智能",
-      "pct": -9.864,
+      "code": "603038",
+      "name": "华立股份",
+      "pct": -9.915,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
-    "height": 5,
-    "seal_rate": 71.6,
-    "promote_rate": null,
+    "height": 4,
+    "seal_rate": 66.3,
+    "promote_rate": 18.4,
     "ladder": [
       {
-        "day": 5,
-        "count": 1,
-        "names": [
-          "电科网安"
-        ]
-      },
-      {
         "day": 4,
-        "count": 1,
-        "names": [
-          "长虹美菱"
-        ]
-      },
-      {
-        "day": 3,
-        "count": 3,
+        "count": 2,
         "names": [
           "西安饮食",
-          "新坐标",
           "会稽山"
         ]
       },
       {
-        "day": 2,
-        "count": 10,
+        "day": 3,
+        "count": 4,
         "names": [
           "银宝山新",
           "诚邦股份",
-          "奥普光电",
-          "好当家",
-          "鑫科材料",
-          "卧龙新能"
+          "二六三",
+          "百傲化学"
+        ]
+      },
+      {
+        "day": 2,
+        "count": 7,
+        "names": [
+          "华新精科",
+          "快克智能",
+          "宏柏新材",
+          "东信和平",
+          "峨眉山Ａ",
+          "西藏旅游"
         ]
       },
       {
         "day": 1,
-        "count": 38,
+        "count": 46,
         "names": [
-          "中安科",
-          "博菲电气",
-          "大唐电信",
-          "中科金财",
-          "星光股份",
-          "竞业达"
+          "华东数控",
+          "华东重机",
+          "北纬科技",
+          "福达股份",
+          "荣联科技",
+          "梦网科技"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 53,
-    "broken": 21,
-    "promote_detail": "",
-    "_note": [
-      "昨日池ERR:HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=10)"
-    ]
+    "limit_up_sealed": 59,
+    "broken": 30,
+    "promote_detail": "1进2: 今日2板7只 / 昨日首板38只"
   },
   "status": {
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
     "sectors": "ok",
-    "concepts": "ok",
+    "concepts": "unreachable:HTTP Error 502: Bad Gateway",
+    "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
     "board_akshare": "ok",
     "limit_up": "ok",
     "limit_down": "ok"
