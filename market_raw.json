@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "weekday": "Friday",
+  "date": "2026-12-12",
+  "weekday": "Saturday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -9,182 +9,191 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3652.71,
-      "pct": 0.49
+      "price": 3629.1,
+      "pct": -0.65
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2339.31,
-      "pct": 1.52
+      "price": 2316.96,
+      "pct": -0.96
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1387.14,
-      "pct": 0.44
+      "price": 1347.97,
+      "pct": -2.82
     }
   ],
   "breadth": {
-    "up": 5668,
-    "down": 947,
-    "limit_up_sina": 83,
-    "limit_up": 59,
+    "up": 3576,
+    "down": 2973,
+    "limit_up_sina": 69,
+    "limit_up": 57,
     "limit_up_source": "东财涨停池",
-    "broken": 30,
-    "limit_down": 9
+    "broken": 15,
+    "limit_down": 16
   },
-  "sectors_up": [
-    {
-      "code": "BK1549",
-      "name": "旅游零售Ⅲ",
-      "pct": 7.98,
-      "inflow": 3.52
-    },
-    {
-      "code": "BK1269",
-      "name": "旅游零售Ⅱ",
-      "pct": 7.98,
-      "inflow": 3.52
-    },
-    {
-      "code": "BK1563",
-      "name": "自然景区",
-      "pct": 7.13,
-      "inflow": 3.09
-    },
-    {
-      "code": "BK1599",
-      "name": "其他医疗服务",
-      "pct": 7.07,
-      "inflow": 0.97
-    },
-    {
-      "code": "BK1562",
-      "name": "人工景区",
-      "pct": 6.25,
-      "inflow": 1.61
-    }
-  ],
+  "sectors_up": [],
   "sectors_down": [],
   "concepts_up": [],
   "inflow_top5": [],
   "limit_up_list": [],
   "limit_down_list": [
     {
-      "code": "300123",
-      "name": "ST亚光",
-      "pct": -18.873,
+      "code": "300324",
+      "name": "旋极信息",
+      "pct": -17.011,
       "reason": ""
     },
     {
       "code": "688066",
       "name": "*ST航图",
-      "pct": -15.789,
+      "pct": -15.865,
+      "reason": ""
+    },
+    {
+      "code": "300047",
+      "name": "天源迪科",
+      "pct": -15.798,
+      "reason": ""
+    },
+    {
+      "code": "301316",
+      "name": "慧博云通",
+      "pct": -13.263,
       "reason": ""
     },
     {
       "code": "600180",
       "name": "*ST瑞茂",
-      "pct": -10.39,
-      "reason": ""
-    },
-    {
-      "code": "603359",
-      "name": "*ST东珠",
-      "pct": -10.294,
-      "reason": ""
-    },
-    {
-      "code": "001255",
-      "name": "博菲电气",
-      "pct": -10.003,
-      "reason": ""
-    },
-    {
-      "code": "600537",
-      "name": "*ST亿晶",
-      "pct": -10.0,
+      "pct": -10.145,
       "reason": ""
     },
     {
       "code": "000838",
       "name": "*ST发展",
-      "pct": -10.0,
+      "pct": -10.101,
       "reason": ""
     },
     {
       "code": "603778",
       "name": "ST国晟",
+      "pct": -10.049,
+      "reason": ""
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "pct": -9.997,
+      "reason": ""
+    },
+    {
+      "code": "001255",
+      "name": "博菲电气",
+      "pct": -9.993,
+      "reason": ""
+    },
+    {
+      "code": "002855",
+      "name": "捷荣技术",
+      "pct": -9.972,
+      "reason": ""
+    },
+    {
+      "code": "002272",
+      "name": "川润股份",
+      "pct": -9.964,
+      "reason": ""
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "pct": -9.943,
+      "reason": ""
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "pct": -9.94,
+      "reason": ""
+    },
+    {
+      "code": "002630",
+      "name": "*ST华西",
       "pct": -9.934,
       "reason": ""
     },
     {
-      "code": "603038",
-      "name": "华立股份",
-      "pct": -9.915,
+      "code": "688141",
+      "name": "杰华特",
+      "pct": -9.871,
+      "reason": ""
+    },
+    {
+      "code": "603359",
+      "name": "*ST东珠",
+      "pct": -9.836,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
-    "height": 4,
-    "seal_rate": 66.3,
-    "promote_rate": 18.4,
+    "height": 5,
+    "seal_rate": 79.2,
+    "promote_rate": 23.9,
     "ladder": [
       {
-        "day": 4,
-        "count": 2,
+        "day": 5,
+        "count": 1,
         "names": [
-          "西安饮食",
-          "会稽山"
+          "西安饮食"
         ]
       },
       {
         "day": 3,
-        "count": 4,
+        "count": 3,
         "names": [
-          "银宝山新",
-          "诚邦股份",
-          "二六三",
-          "百傲化学"
+          "峨眉山Ａ",
+          "华新精科",
+          "东信和平"
         ]
       },
       {
         "day": 2,
-        "count": 7,
+        "count": 11,
         "names": [
-          "华新精科",
-          "快克智能",
-          "宏柏新材",
-          "东信和平",
-          "峨眉山Ａ",
-          "西藏旅游"
+          "富奥股份",
+          "桂林旅游",
+          "一鸣食品",
+          "冰山冷热",
+          "百洋股份",
+          "陕西金叶"
         ]
       },
       {
         "day": 1,
-        "count": 46,
+        "count": 42,
         "names": [
-          "华东数控",
-          "华东重机",
-          "北纬科技",
-          "福达股份",
-          "荣联科技",
-          "梦网科技"
+          "传智教育",
+          "悦心健康",
+          "九安医疗",
+          "信雅达",
+          "顺控发展",
+          "恒丰纸业"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 59,
-    "broken": 30,
-    "promote_detail": "1进2: 今日2板7只 / 昨日首板38只"
+    "limit_up_sealed": 57,
+    "broken": 15,
+    "promote_detail": "1进2: 今日2板11只 / 昨日首板46只"
   },
   "status": {
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
-    "sectors": "ok",
+    "sectors": "unreachable:HTTP Error 502: Bad Gateway",
     "concepts": "unreachable:HTTP Error 502: Bad Gateway",
     "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
     "board_akshare": "ok",
