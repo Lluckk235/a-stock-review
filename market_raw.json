@@ -9,97 +9,149 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3625.82,
-      "pct": -0.05
+      "price": 3622.14,
+      "pct": -0.15
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2350.15,
-      "pct": 0.9
+      "price": 2359.21,
+      "pct": 1.29
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1351.13,
-      "pct": 0.55
+      "price": 1343.79,
+      "pct": -0.0
     }
   ],
   "breadth": {
-    "up": 1784,
-    "down": 4802,
-    "limit_up_sina": 27,
-    "limit_up": 21,
+    "up": 1923,
+    "down": 4687,
+    "limit_up_sina": 48,
+    "limit_up": 32,
     "limit_up_source": "东财涨停池",
-    "broken": 15,
-    "limit_down": 30
+    "broken": 21,
+    "limit_down": 38
   },
   "sectors_up": [
     {
       "code": "BK1556",
       "name": "教育运营及其他",
-      "pct": 5.56,
-      "inflow": 0.11
+      "pct": 5.25,
+      "inflow": 0.15
     },
     {
       "code": "BK1503",
       "name": "果蔬加工",
-      "pct": 3.53,
-      "inflow": 0.01
+      "pct": 3.65,
+      "inflow": -0.01
+    },
+    {
+      "code": "BK1592",
+      "name": "通信线缆及配套",
+      "pct": 2.41,
+      "inflow": 7.55
     },
     {
       "code": "BK1621",
       "name": "锂",
-      "pct": 2.83,
-      "inflow": 4.44
+      "pct": 2.38,
+      "inflow": 6.19
     },
     {
-      "code": "BK1326",
-      "name": "半导体设备",
-      "pct": 2.28,
-      "inflow": 8.9
-    },
-    {
-      "code": "BK1015",
-      "name": "能源金属",
-      "pct": 2.18,
-      "inflow": 4.49
+      "code": "BK1408",
+      "name": "机器人",
+      "pct": 2.01,
+      "inflow": 10.8
     }
   ],
-  "sectors_down": [],
-  "concepts_up": [
+  "sectors_down": [
     {
-      "code": "BK1766",
-      "name": "智能音箱",
-      "pct": 2.17,
-      "inflow": 6.8
+      "code": "BK1295",
+      "name": "其他数字媒体",
+      "pct": -7.07,
+      "inflow": -2.22
     },
+    {
+      "code": "BK1321",
+      "name": "火电设备",
+      "pct": -4.96,
+      "inflow": -0.0
+    },
+    {
+      "code": "BK1514",
+      "name": "水产养殖",
+      "pct": -4.85,
+      "inflow": -1.7
+    },
+    {
+      "code": "BK1559",
+      "name": "餐饮",
+      "pct": -4.71,
+      "inflow": -0.28
+    },
+    {
+      "code": "BK1563",
+      "name": "自然景区",
+      "pct": -4.43,
+      "inflow": -2.2
+    }
+  ],
+  "concepts_up": [
     {
       "code": "BK1145",
       "name": "机器人执行器",
-      "pct": 1.66,
-      "inflow": 8.3
+      "pct": 3.18,
+      "inflow": 26.64
     },
     {
       "code": "BK1770",
       "name": "昨日成交前十",
-      "pct": 1.64,
-      "inflow": 18.23
-    },
-    {
-      "code": "BK1630",
-      "name": "昨日首板",
-      "pct": 1.48,
-      "inflow": -14.08
+      "pct": 2.59,
+      "inflow": 56.74
     },
     {
       "code": "BK1119",
       "name": "PLC概念",
-      "pct": 1.43,
-      "inflow": 0.89
+      "pct": 2.38,
+      "inflow": 4.49
+    },
+    {
+      "code": "BK1766",
+      "name": "智能音箱",
+      "pct": 2.18,
+      "inflow": 9.11
+    },
+    {
+      "code": "BK0901",
+      "name": "3D摄像头",
+      "pct": 2.02,
+      "inflow": 11.21
     }
   ],
-  "inflow_top5": [],
+  "inflow_top5": [
+    {
+      "name": "通信设备",
+      "inflow": 60.2
+    },
+    {
+      "name": "通信",
+      "inflow": 56.68
+    },
+    {
+      "name": "通信网络设备及器件",
+      "inflow": 48.75
+    },
+    {
+      "name": "电子",
+      "inflow": 36.6
+    },
+    {
+      "name": "消费电子",
+      "inflow": 24.0
+    }
+  ],
   "limit_up_list": [],
   "limit_down_list": [
     {
@@ -109,27 +161,27 @@
       "reason": ""
     },
     {
-      "code": "300949",
-      "name": "奥雅股份",
-      "pct": -18.419,
-      "reason": ""
-    },
-    {
-      "code": "300559",
-      "name": "佳发教育",
-      "pct": -11.698,
-      "reason": ""
-    },
-    {
       "code": "300027",
       "name": "ST华谊",
-      "pct": -10.784,
+      "pct": -16.667,
+      "reason": ""
+    },
+    {
+      "code": "300949",
+      "name": "奥雅股份",
+      "pct": -16.524,
       "reason": ""
     },
     {
       "code": "688793",
       "name": "倍轻松",
       "pct": -10.592,
+      "reason": ""
+    },
+    {
+      "code": "300559",
+      "name": "佳发教育",
+      "pct": -10.312,
       "reason": ""
     },
     {
@@ -145,9 +197,21 @@
       "reason": ""
     },
     {
+      "code": "002501",
+      "name": "*ST利源",
+      "pct": -10.112,
+      "reason": ""
+    },
+    {
       "code": "603843",
       "name": "*ST正平",
       "pct": -10.063,
+      "reason": ""
+    },
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "pct": -10.046,
       "reason": ""
     },
     {
@@ -157,8 +221,20 @@
       "reason": ""
     },
     {
+      "code": "600396",
+      "name": "华电辽能",
+      "pct": -10.04,
+      "reason": ""
+    },
+    {
       "code": "000721",
       "name": "西安饮食",
+      "pct": -10.03,
+      "reason": ""
+    },
+    {
+      "code": "000978",
+      "name": "桂林旅游",
       "pct": -10.03,
       "reason": ""
     },
@@ -181,9 +257,33 @@
       "reason": ""
     },
     {
+      "code": "000525",
+      "name": "红太阳",
+      "pct": -10.019,
+      "reason": ""
+    },
+    {
       "code": "000158",
       "name": "常山北明",
       "pct": -10.018,
+      "reason": ""
+    },
+    {
+      "code": "605577",
+      "name": "龙版传媒",
+      "pct": -10.017,
+      "reason": ""
+    },
+    {
+      "code": "000521",
+      "name": "长虹美菱",
+      "pct": -10.017,
+      "reason": ""
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "pct": -10.002,
       "reason": ""
     },
     {
@@ -208,6 +308,12 @@
       "code": "601086",
       "name": "国芳集团",
       "pct": -9.992,
+      "reason": ""
+    },
+    {
+      "code": "603657",
+      "name": "春光科技",
+      "pct": -9.991,
       "reason": ""
     },
     {
@@ -241,9 +347,9 @@
       "reason": ""
     },
     {
-      "code": "000555",
-      "name": "神州信息",
-      "pct": -9.964,
+      "code": "603191",
+      "name": "望变电气",
+      "pct": -9.963,
       "reason": ""
     },
     {
@@ -253,9 +359,9 @@
       "reason": ""
     },
     {
-      "code": "600396",
-      "name": "华电辽能",
-      "pct": -9.94,
+      "code": "000609",
+      "name": "*ST中迪",
+      "pct": -9.936,
       "reason": ""
     },
     {
@@ -271,58 +377,52 @@
       "reason": ""
     },
     {
-      "code": "600838",
-      "name": "上海九百",
-      "pct": -9.881,
-      "reason": ""
-    },
-    {
-      "code": "000525",
-      "name": "红太阳",
-      "pct": -9.833,
+      "code": "301313",
+      "name": "凡拓数创",
+      "pct": -9.876,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
     "height": 3,
-    "seal_rate": 58.3,
-    "promote_rate": 8.8,
+    "seal_rate": 60.4,
+    "promote_rate": 11.8,
     "ladder": [
       {
         "day": 3,
-        "count": 2,
+        "count": 1,
         "names": [
-          "首开股份",
-          "中旗新材"
+          "首开股份"
         ]
       },
       {
         "day": 2,
-        "count": 3,
+        "count": 4,
         "names": [
           "广宇集团",
+          "兆威机电",
           "电科芯片",
           "铁流股份"
         ]
       },
       {
         "day": 1,
-        "count": 16,
+        "count": 27,
         "names": [
           "千里科技",
           "国光电器",
+          "维宏股份",
           "智度股份",
           "鸣志电器",
-          "远程股份",
-          "华控赛格"
+          "远程股份"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 21,
-    "broken": 15,
-    "promote_detail": "1进2: 今日2板3只 / 昨日首板34只"
+    "limit_up_sealed": 32,
+    "broken": 21,
+    "promote_detail": "1进2: 今日2板4只 / 昨日首板34只"
   },
   "status": {
     "indices": "ok",
@@ -330,7 +430,6 @@
     "limit_up_sina": "ok",
     "sectors": "ok",
     "concepts": "ok",
-    "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
     "board_akshare": "ok",
     "limit_up": "ok",
     "limit_down": "ok"
