@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "weekday": "Wednesday",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -9,350 +9,378 @@
     {
       "code": "sh000001",
       "name": "上证指数",
-      "price": 3578.63,
-      "pct": -0.68
+      "price": 3583.72,
+      "pct": 0.14
     },
     {
       "code": "sz399006",
       "name": "创业板指",
-      "price": 2227.33,
-      "pct": -2.52
+      "price": 2238.04,
+      "pct": 0.48
     },
     {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1246.21,
-      "pct": -2.67
+      "price": 1263.06,
+      "pct": 1.35
     }
   ],
   "breadth": {
-    "up": 840,
-    "down": 5852,
-    "limit_up_sina": 39,
-    "limit_up": 32,
+    "up": 3698,
+    "down": 2778,
+    "limit_up_sina": 100,
+    "limit_up": 62,
     "limit_up_source": "东财涨停池",
-    "broken": 18,
-    "limit_down": 44
+    "broken": 23,
+    "limit_down": 29
   },
-  "sectors_up": [],
-  "sectors_down": [],
-  "concepts_up": [],
-  "inflow_top5": [],
+  "sectors_up": [
+    {
+      "code": "BK1296",
+      "name": "视频媒体",
+      "pct": 5.72,
+      "inflow": 2.03
+    },
+    {
+      "code": "BK1395",
+      "name": "机床工具",
+      "pct": 4.8,
+      "inflow": 5.5
+    },
+    {
+      "code": "BK1408",
+      "name": "机器人",
+      "pct": 4.73,
+      "inflow": 11.71
+    },
+    {
+      "code": "BK1600",
+      "name": "医疗研发外包",
+      "pct": 3.51,
+      "inflow": 6.78
+    },
+    {
+      "code": "BK1396",
+      "name": "金属制品",
+      "pct": 3.37,
+      "inflow": 13.67
+    }
+  ],
+  "sectors_down": [
+    {
+      "code": "BK1559",
+      "name": "餐饮",
+      "pct": -6.14,
+      "inflow": -0.69
+    },
+    {
+      "code": "BK1625",
+      "name": "钨",
+      "pct": -5.5,
+      "inflow": -3.04
+    },
+    {
+      "code": "BK1556",
+      "name": "教育运营及其他",
+      "pct": -4.73,
+      "inflow": -0.22
+    },
+    {
+      "code": "BK1510",
+      "name": "其他养殖",
+      "pct": -4.53,
+      "inflow": -0.15
+    },
+    {
+      "code": "BK1514",
+      "name": "水产养殖",
+      "pct": -3.8,
+      "inflow": -1.53
+    }
+  ],
+  "concepts_up": [
+    {
+      "code": "BK1145",
+      "name": "机器人执行器",
+      "pct": 6.15,
+      "inflow": 30.57
+    },
+    {
+      "code": "BK1100",
+      "name": "减速器",
+      "pct": 5.76,
+      "inflow": 34.87
+    },
+    {
+      "code": "BK1645",
+      "name": "昨日打二板以上表现",
+      "pct": 5.73,
+      "inflow": -2.01
+    },
+    {
+      "code": "BK1051",
+      "name": "昨日连板_含一字",
+      "pct": 4.75,
+      "inflow": -7.16
+    },
+    {
+      "code": "BK1184",
+      "name": "人形机器人",
+      "pct": 3.87,
+      "inflow": 91.01
+    }
+  ],
+  "inflow_top5": [
+    {
+      "name": "机械设备",
+      "inflow": 44.23
+    },
+    {
+      "name": "汽车零部件",
+      "inflow": 32.69
+    },
+    {
+      "name": "汽车",
+      "inflow": 30.73
+    },
+    {
+      "name": "底盘与发动机系统",
+      "inflow": 22.42
+    },
+    {
+      "name": "通用设备",
+      "inflow": 22.23
+    }
+  ],
   "limit_up_list": [],
   "limit_down_list": [
     {
+      "code": "301639",
+      "name": "C优邦",
+      "pct": -22.724,
+      "reason": ""
+    },
+    {
+      "code": "300056",
+      "name": "中创环保",
+      "pct": -19.966,
+      "reason": ""
+    },
+    {
       "code": "688130",
       "name": "*ST晶华",
-      "pct": -20.093,
-      "reason": ""
-    },
-    {
-      "code": "688066",
-      "name": "*ST航图",
-      "pct": -20.0,
-      "reason": ""
-    },
-    {
-      "code": "300044",
-      "name": "*ST赛为",
-      "pct": -19.118,
-      "reason": ""
-    },
-    {
-      "code": "301259",
-      "name": "艾布鲁",
-      "pct": -18.06,
+      "pct": -18.421,
       "reason": ""
     },
     {
       "code": "920575",
       "name": "*ST康乐",
-      "pct": -17.931,
+      "pct": -13.445,
       "reason": ""
     },
     {
-      "code": "300553",
-      "name": "集智股份",
-      "pct": -16.578,
+      "code": "300044",
+      "name": "*ST赛为",
+      "pct": -12.727,
       "reason": ""
     },
     {
-      "code": "300081",
-      "name": "ST恒信",
-      "pct": -15.0,
+      "code": "688066",
+      "name": "*ST航图",
+      "pct": -12.5,
       "reason": ""
     },
     {
-      "code": "301667",
-      "name": "纳百川",
-      "pct": -14.036,
-      "reason": ""
-    },
-    {
-      "code": "301287",
-      "name": "康力源",
-      "pct": -12.452,
-      "reason": ""
-    },
-    {
-      "code": "300352",
-      "name": "ST信源",
-      "pct": -12.042,
-      "reason": ""
-    },
-    {
-      "code": "301125",
-      "name": "腾亚精工",
-      "pct": -10.847,
+      "code": "000826",
+      "name": "*ST启环",
+      "pct": -10.345,
       "reason": ""
     },
     {
       "code": "002269",
       "name": "美邦服饰",
-      "pct": -10.526,
+      "pct": -10.294,
       "reason": ""
     },
     {
-      "code": "600187",
-      "name": "*ST国中",
-      "pct": -10.417,
-      "reason": ""
-    },
-    {
-      "code": "000078",
-      "name": "ST海王",
+      "code": "600537",
+      "name": "*ST亿晶",
       "pct": -10.256,
       "reason": ""
     },
     {
-      "code": "300843",
-      "name": "胜蓝股份",
-      "pct": -10.157,
+      "code": "000838",
+      "name": "*ST发展",
+      "pct": -10.256,
       "reason": ""
     },
     {
-      "code": "000926",
-      "name": "福星股份",
-      "pct": -10.145,
+      "code": "600439",
+      "name": "ST瑞贝卡",
+      "pct": -10.236,
       "reason": ""
     },
     {
-      "code": "002607",
-      "name": "中公教育",
+      "code": "002630",
+      "name": "*ST华西",
+      "pct": -10.169,
+      "reason": ""
+    },
+    {
+      "code": "000892",
+      "name": "ST欢瑞",
+      "pct": -10.138,
+      "reason": ""
+    },
+    {
+      "code": "603398",
+      "name": "ST沐邦",
+      "pct": -10.104,
+      "reason": ""
+    },
+    {
+      "code": "603843",
+      "name": "*ST正平",
       "pct": -10.072,
       "reason": ""
     },
     {
-      "code": "000890",
-      "name": "法尔胜",
-      "pct": -10.066,
+      "code": "600965",
+      "name": "*ST福成",
+      "pct": -10.056,
       "reason": ""
     },
     {
-      "code": "603778",
-      "name": "ST国晟",
-      "pct": -10.046,
+      "code": "002528",
+      "name": "*ST英飞",
+      "pct": -10.019,
       "reason": ""
     },
     {
-      "code": "603668",
-      "name": "天马科技",
-      "pct": -10.042,
-      "reason": ""
-    },
-    {
-      "code": "601777",
-      "name": "千里科技",
-      "pct": -10.015,
-      "reason": ""
-    },
-    {
-      "code": "003013",
-      "name": "地铁设计",
-      "pct": -10.015,
-      "reason": ""
-    },
-    {
-      "code": "603255",
-      "name": "鼎际得",
-      "pct": -10.008,
-      "reason": ""
-    },
-    {
-      "code": "603163",
-      "name": "圣晖集成",
-      "pct": -10.003,
-      "reason": ""
-    },
-    {
-      "code": "002931",
-      "name": "锋龙股份",
-      "pct": -10.002,
-      "reason": ""
-    },
-    {
-      "code": "603955",
-      "name": "灵动股份",
+      "code": "600533",
+      "name": "栖霞建设",
       "pct": -10.0,
-      "reason": ""
-    },
-    {
-      "code": "603580",
-      "name": "艾艾精工",
-      "pct": -9.996,
-      "reason": ""
-    },
-    {
-      "code": "603261",
-      "name": "立航科技",
-      "pct": -9.993,
       "reason": ""
     },
     {
       "code": "605255",
       "name": "天普股份",
-      "pct": -9.987,
+      "pct": -10.0,
       "reason": ""
     },
     {
-      "code": "603360",
-      "name": "ST百傲",
-      "pct": -9.977,
+      "code": "002146",
+      "name": "荣盛发展",
+      "pct": -10.0,
       "reason": ""
     },
     {
-      "code": "002045",
-      "name": "国光电器",
-      "pct": -9.977,
+      "code": "002650",
+      "name": "ST加加",
+      "pct": -10.0,
       "reason": ""
     },
     {
-      "code": "688827",
-      "name": "钶锐锶",
-      "pct": -9.974,
+      "code": "603261",
+      "name": "立航科技",
+      "pct": -9.992,
       "reason": ""
     },
     {
-      "code": "600877",
-      "name": "电科芯片",
-      "pct": -9.969,
+      "code": "002242",
+      "name": "九阳股份",
+      "pct": -9.992,
       "reason": ""
     },
     {
-      "code": "002082",
-      "name": "ST万邦",
-      "pct": -9.957,
+      "code": "603606",
+      "name": "东方电缆",
+      "pct": -9.985,
       "reason": ""
     },
     {
-      "code": "000586",
-      "name": "汇源通信",
-      "pct": -9.956,
+      "code": "002221",
+      "name": "东华能源",
+      "pct": -9.973,
       "reason": ""
     },
     {
-      "code": "002036",
-      "name": "联创电子",
-      "pct": -9.955,
+      "code": "603021",
+      "name": "*ST华鹏",
+      "pct": -9.963,
       "reason": ""
     },
     {
-      "code": "300068",
-      "name": "ST南都",
-      "pct": -9.934,
+      "code": "603578",
+      "name": "三星新材",
+      "pct": -9.961,
       "reason": ""
     },
     {
-      "code": "600606",
-      "name": "绿地控股",
-      "pct": -9.89,
+      "code": "002306",
+      "name": "ST云网",
+      "pct": -9.901,
       "reason": ""
     },
     {
-      "code": "301316",
-      "name": "慧博云通",
-      "pct": -9.876,
-      "reason": ""
-    },
-    {
-      "code": "600222",
-      "name": "太龙药业",
-      "pct": -9.864,
-      "reason": ""
-    },
-    {
-      "code": "600567",
-      "name": "山鹰国际",
-      "pct": -9.859,
-      "reason": ""
-    },
-    {
-      "code": "000572",
-      "name": "海马汽车",
-      "pct": -9.859,
-      "reason": ""
-    },
-    {
-      "code": "600376",
-      "name": "首开股份",
-      "pct": -9.846,
-      "reason": ""
-    },
-    {
-      "code": "002719",
-      "name": "ST麦趣",
-      "pct": -9.804,
+      "code": "002055",
+      "name": "ST得润",
+      "pct": -9.888,
       "reason": ""
     }
   ],
   "broken_list": [],
   "board": {
-    "height": 5,
-    "seal_rate": 64.0,
-    "promote_rate": 20.0,
+    "height": 3,
+    "seal_rate": 72.9,
+    "promote_rate": null,
     "ladder": [
       {
-        "day": 5,
+        "day": 3,
         "count": 1,
         "names": [
-          "粤宏远Ａ"
+          "广东鸿图"
         ]
       },
       {
         "day": 2,
-        "count": 4,
+        "count": 7,
         "names": [
-          "英洛华",
-          "蒙娜丽莎",
-          "广东鸿图",
-          "安记食品"
+          "德豪润达",
+          "恒宝股份",
+          "嘉美包装",
+          "爱丽家居",
+          "合富中国",
+          "东信和平"
         ]
       },
       {
         "day": 1,
-        "count": 27,
+        "count": 54,
         "names": [
-          "德豪润达",
-          "嘉美包装",
-          "爱丽家居",
-          "恒宝股份",
-          "同庆楼",
-          "西陇科学"
+          "天融信",
+          "千里科技",
+          "三峡新材",
+          "林平发展",
+          "恒银科技",
+          "联域股份"
         ]
       }
     ],
     "source": "东财涨停板专题(akshare)",
-    "limit_up_sealed": 32,
-    "broken": 18,
-    "promote_detail": "1进2: 今日2板4只 / 昨日首板20只"
+    "limit_up_sealed": 62,
+    "broken": 23,
+    "promote_detail": "",
+    "_note": [
+      "昨日池ERR:HTTPSConnectionPool(host='push2ex.eastmoney.com', port=443): Read timed out. (read timeout=10)"
+    ]
   },
   "status": {
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
-    "sectors": "unreachable:HTTP Error 502: Bad Gateway",
-    "concepts": "unreachable:HTTP Error 502: Bad Gateway",
-    "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
+    "sectors": "ok",
+    "concepts": "ok",
     "board_akshare": "ok",
     "limit_up": "ok",
     "limit_down": "ok"
