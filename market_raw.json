@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "weekday": "Thursday",
+  "date": "2027-01-01",
+  "weekday": "Friday",
   "gate": {
     "pass": true,
     "reason": ""
@@ -34,10 +34,124 @@
     "broken": 18,
     "limit_down": 29
   },
-  "sectors_up": [],
-  "sectors_down": [],
-  "concepts_up": [],
-  "inflow_top5": [],
+  "sectors_up": [
+    {
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "pct": 11.54,
+      "inflow": 39.08
+    },
+    {
+      "code": "BK0737",
+      "name": "软件开发",
+      "pct": 7.67,
+      "inflow": 57.45
+    },
+    {
+      "code": "BK1615",
+      "name": "铜",
+      "pct": 6.82,
+      "inflow": 32.4
+    },
+    {
+      "code": "BK1296",
+      "name": "视频媒体",
+      "pct": 6.17,
+      "inflow": 2.0
+    },
+    {
+      "code": "BK1207",
+      "name": "计算机",
+      "pct": 6.1,
+      "inflow": 134.84
+    }
+  ],
+  "sectors_down": [
+    {
+      "code": "BK1321",
+      "name": "火电设备",
+      "pct": -2.33,
+      "inflow": 0.1
+    },
+    {
+      "code": "BK1369",
+      "name": "长材",
+      "pct": -2.28,
+      "inflow": -0.32
+    },
+    {
+      "code": "BK1611",
+      "name": "国有大型银行Ⅲ",
+      "pct": -1.81,
+      "inflow": -8.88
+    },
+    {
+      "code": "BK1556",
+      "name": "教育运营及其他",
+      "pct": -1.75,
+      "inflow": -0.07
+    },
+    {
+      "code": "BK1509",
+      "name": "水产饲料",
+      "pct": -1.49,
+      "inflow": -0.15
+    }
+  ],
+  "concepts_up": [
+    {
+      "code": "BK0885",
+      "name": "VPN",
+      "pct": 9.38,
+      "inflow": 9.4
+    },
+    {
+      "code": "BK1047",
+      "name": "数据安全",
+      "pct": 8.99,
+      "inflow": 56.28
+    },
+    {
+      "code": "BK1075",
+      "name": "电子身份证",
+      "pct": 8.46,
+      "inflow": 17.89
+    },
+    {
+      "code": "BK1132",
+      "name": "MLOps概念",
+      "pct": 8.27,
+      "inflow": 2.98
+    },
+    {
+      "code": "BK0655",
+      "name": "网络安全",
+      "pct": 7.72,
+      "inflow": 101.03
+    }
+  ],
+  "inflow_top5": [
+    {
+      "name": "计算机",
+      "inflow": 134.84
+    },
+    {
+      "name": "软件开发",
+      "inflow": 57.45
+    },
+    {
+      "name": "IT服务Ⅲ",
+      "inflow": 56.54
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "inflow": 56.54
+    },
+    {
+      "name": "有色金属",
+      "inflow": 52.13
+    }
+  ],
   "limit_up_list": [],
   "limit_down_list": [
     {
@@ -262,9 +376,8 @@
     "indices": "ok",
     "breadth_em": "ok",
     "limit_up_sina": "ok",
-    "sectors": "unreachable:HTTP Error 502: Bad Gateway",
-    "concepts": "unreachable:HTTP Error 502: Bad Gateway",
-    "sectors_detail": "unreachable:HTTP Error 502: Bad Gateway",
+    "sectors": "ok",
+    "concepts": "ok",
     "board_akshare": "ok",
     "limit_up": "ok",
     "limit_down": "ok"
